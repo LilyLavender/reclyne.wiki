@@ -1,4 +1,3 @@
-# *reclyne* Roadmap
 List of current planned features
 
 #### Alpha
