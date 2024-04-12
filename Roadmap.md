@@ -1,15 +1,14 @@
 List of current planned features
 
 #### Alpha
-  - Import/Export data
+  - Import/Export data (Feature-complete, currently needs refactoring)
   - View all shortcuts
-  - Add functionality for about section
+  - Functionality for about section
   - Column customization 
-  - Theme customization 
+  - Theme customization (Current WIP)
   - Compatibility for browsers other than Chrome 
 
 #### Beta
-  - Change document title when unsaved changes are present 
   - Move around grid with keyboard 
   - Clear month/other range
   - Mark as complete/incomplete 
@@ -19,4 +18,4 @@ List of current planned features
   - Loading screen 
 
 #### Full release
-  - More coming soon
+  - More coming soon...
