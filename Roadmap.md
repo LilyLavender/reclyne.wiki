@@ -1,12 +1,9 @@
 List of current planned features
 
 #### Alpha
-  - Import/Export data (Feature-complete, currently needs refactoring)
-  - View all shortcuts
-  - Functionality for about section
-  - Column customization 
-  - Theme customization (Current WIP)
-  - Compatibility for browsers other than Chrome 
+  - Column customization **[a1.2]**
+  - Theme customization **[a1.3]**
+  - Compatibility for browsers other than Chrome **[a1.3]**
 
 #### Beta
   - Move around grid with keyboard 
